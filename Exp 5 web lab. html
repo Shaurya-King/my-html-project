@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        .form-box {
+            width: 450px;
+            margin: 30px auto;
+            padding: 20px;
+            border: 1px solid black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, select, textarea {
+            margin-top: 5px;
+            padding: 6px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            border-top: 1px solid gray;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-box">
+
+    <h2>Student Registration Form</h2>
+
+    <form action="submit.html" method="post">
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname"
+        placeholder="Enter your full name" required>
+
+        <label>Email:</label>
+        <input type="email" name="email"
+        placeholder="Enter your email address" required>
+
+        <label>Password:</label>
+        <input type="password" name="password"
+        placeholder="Enter password" required>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+
+        <br><br>
+
+        <label>Select Course:</label>
+        <select name="course">
+            <option value="">Choose Course</option>
+            <option>B.Tech CSE</option>
+            <option>B.Tech AI & ML</option>
+            <option>B.Tech IT</option>
+            <option>B.Tech ECE</option>
+        </select>
+
+        <label>Contact Number:</label>
+        <input type="tel" name="phone"
+        placeholder="Enter phone number">
+
+        <label>Address:</label>
+        <textarea name="address" rows="4" cols="35"
+        placeholder="Enter your address"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+    <footer>
+        <p>&copy; Student Registration Portal</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
