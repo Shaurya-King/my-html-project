@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAYCOVE | HOTEL BOOKING</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f5f8;
+            color: #303348;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 880px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 5px;
+        }
+
+        h1 {
+            font-size: 29px;
+            color: #34364b;
+            margin-bottom: 10px;
+        }
+
+        h1 span {
+            color: #77798d;
+            padding: 0 7px;
+        }
+
+        .subtitle {
+            color: #a0a1ad;
+            font-size: 14px;
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            color: #626789;
+            font-size: 23px;
+            margin-bottom: 25px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px 45px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        label {
+            font-size: 14px;
+            font-weight: bold;
+            color: #656779;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            height: 42px;
+            border: 1px solid #e1e2e9;
+            border-radius: 4px;
+            font-size: 14px;
+            font-family: Arial, sans-serif;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #8589ae;
+        }
+
+        .buttons {
+            margin-top: 35px;
+        }
+
+        .book-btn {
+            background-color: #62678e;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .book-btn:hover {
+            background-color: #4f547a;
+        }
+
+        .reset-btn {
+            background: none;
+            border: none;
+            margin-left: 25px;
+            cursor: pointer;
+            color: #626477;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px 20px;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>STAYCOVE <span>|</span> HOTEL BOOKING</h1>
+
+        <p class="subtitle">
+            Plan your stay • Complete the reservation form
+        </p>
+
+        <h2>Reserve Your Room</h2>
+
+        <form>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text"
+                           placeholder="Enter your full name"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email"
+                           placeholder="Enter your email address"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label>Check-in Date</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Room Type</label>
+                    <select required>
+                        <option value="">Select Room</option>
+                        <option>Single Room</option>
+                        <option>Double Room</option>
+                        <option>Deluxe Room</option>
+                        <option>Suite</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Number of Guests</label>
+                    <input type="number"
+                           min="1"
+                           value="1"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label>Special Requests</label>
+                    <textarea placeholder="Enter any special requests"></textarea>
+                </div>
+
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="book-btn">
+                    Book Now
+                </button>
+
+                <button type="reset" class="reset-btn">
+                    RESET
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
